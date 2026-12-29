@@ -1,10 +1,5 @@
 export type CaseType =
-  | "upper"
-  | "lower"
-  | "title"
-  | "camel"
-  | "snake"
-  | "kebab";
+  "upper" | "lower" | "title" | "camel" | "snake" | "kebab";
 
 export interface ConvertOptions {
   text: string;
