@@ -25,7 +25,8 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@biomejs/biome": "2.6.11",
-    "astro": "^7.4.14",
+    "@emnapi/runtime": "1.11.3",
+    "astro": "^7.5.3",
     "typescript": "^6.0.3"
   },
   "dependencies": {
